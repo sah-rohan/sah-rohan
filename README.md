@@ -1,45 +1,65 @@
-<div align="center">
-  
-  # Hey! 👋 I'm Rohan, meet my octocat!
-  
-  <img width="600" alt="octocat" src="https://github.com/user-attachments/assets/0d643a14-f6cb-4508-94ff-e8a848962aca" />
+<picture>
+  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/pixel-room?username=sah-rohan&mode=light&v=2026-11-28" />
+  <img src="https://www.gitskins.com/api/section/pixel-room?username=sah-rohan&mode=dark&v=2026-11-28" width="100%" alt="Rohan Sah's pixel studio" />
+</picture>
 
-</div>
+<sub>Hey! 👋 I'm Rohan. The window shows the weather where I am right now. The monitor scrolls my latest commits; the shelf holds a book for each language I write.</sub>
 
----
+<a href="https://github.com/sah-rohan">GitHub</a> · <a href="https://rohansah.dev">Website</a> · <a href="https://github.com/orgs/Indu-Sah-Foundation/repositories">Indu Sah Foundation</a>
 
-## Interests
+<picture>
+  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/studio-about?username=sah-rohan&mode=light&v=2026-11-28" />
+  <img src="https://www.gitskins.com/api/section/studio-about?username=sah-rohan&mode=dark&v=2026-11-28" width="100%" alt="About Rohan Sah: software engineer working on distributed systems, cloud and machine learning" />
+</picture>
 
--  Distributed Systems
--  Cloud Computing
--  Machine Learning
--  Full-Stack Software Engineering
--  Quantum Computing 
----
+<picture>
+  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/pixel-hud?username=sah-rohan&mode=light&v=2026-11-28" />
+  <img src="https://www.gitskins.com/api/section/pixel-hud?username=sah-rohan&mode=dark&v=2026-11-28" width="100%" alt="Commits, pull requests, stars and best streak" />
+</picture>
 
-## Currently I am working on...
--  Building full-stack software @ **John Deere Financial**
--  Researching AI/ML to simulate and optimize treatment planning for IBD patients @ **The University of California, San Francisco**
--  Scaling and maintaining software @ **Indu Sah Foundation**
--  Cramming for exams @ **Iowa State University**
--  Developing a Raft algorithm simulator with Rust and C++
--  Learning how to design scalable software systems
--  Grinding LeetCode
--  A very difficult/interesting project....
--  Trying to run >= 30 mins daily
+<picture>
+  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/pixel-header?username=sah-rohan&title=%3E+Interests&mode=light&v=2026-11-28" />
+  <img src="https://www.gitskins.com/api/section/pixel-header?username=sah-rohan&title=%3E+Interests&mode=dark&v=2026-11-28" width="100%" alt="Interests" />
+</picture>
 
+- 🌐 Distributed Systems
+- ☁️ Cloud Computing
+- 🧠 Machine Learning
+- 🧩 Full-Stack Software Engineering
+- ⚛️ Quantum Computing
 
----
+<picture>
+  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/pixel-header?username=sah-rohan&title=%3E+Currently+working+on&mode=light&v=2026-11-28" />
+  <img src="https://www.gitskins.com/api/section/pixel-header?username=sah-rohan&title=%3E+Currently+working+on&mode=dark&v=2026-11-28" width="100%" alt="Currently working on" />
+</picture>
 
-## Selected work
+- 🚜 Building full-stack software @ **John Deere Financial**
+- 🧬 Researching AI/ML to simulate and optimize treatment planning for IBD patients @ **The University of California, San Francisco**
+- 🏗️ Scaling and maintaining software @ **Indu Sah Foundation**
+- 📚 Cramming for exams @ **Iowa State University**
+- 🦀 Developing a Raft algorithm simulator with Rust and C++
+- 📐 Learning how to design scalable software systems
+- 💻 Grinding LeetCode
+- 🤫 A very difficult/interesting project....
+- 🏃 Trying to run >= 30 mins daily
 
-- [**Federated Learning Platform**](https://github.com/exploratoryprorammer/Federated-Learning-Platform) — Utilizing distributed systems to enable privacy-preserving machine learning on decentralized data sources without ever moving raw data from edge devices
-- [**Indu Sah Foundation Software**](https://github.com/orgs/Indu-Sah-Foundation/repositories) — (~14.1 k lines) Built Azure infrastructure with Terraform + high performant Go backend + Responsive React Frontend
-- [**Distributed KV Store**](https://github.com/sah-rohan/Dirtributed-KV-Store) — Fault-tolerant distributed key-value store in Go implementing the Raft consensus protocol for leader election, log replication, and automatic failover across a replicated cluster
+<picture>
+  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/pixel-header?username=sah-rohan&title=%3E+Projects&mode=light&v=2026-11-28" />
+  <img src="https://www.gitskins.com/api/section/pixel-header?username=sah-rohan&title=%3E+Projects&mode=dark&v=2026-11-28" width="100%" alt="Projects" />
+</picture>
+
+<a href="https://github.com/sah-rohan/Federated-Learning-Platform"><picture><source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/pixel-card?username=sah-rohan&i=0&r=Federated-Learning-Platform&mode=light&v=2026-11-28" /><img src="https://www.gitskins.com/api/section/pixel-card?username=sah-rohan&i=0&r=Federated-Learning-Platform&mode=dark&v=2026-11-28" width="49%" alt="Federated-Learning-Platform: privacy-preserving machine learning on decentralized data" /></picture></a> <a href="https://github.com/Indu-Sah-Foundation/ISF-Backend"><picture><source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/pixel-card?username=sah-rohan&i=1&r=ISF-Backend&mode=light&v=2026-11-28" /><img src="https://www.gitskins.com/api/section/pixel-card?username=sah-rohan&i=1&r=ISF-Backend&mode=dark&v=2026-11-28" width="49%" alt="ISF-Backend: Indu Sah Foundation's Go backend" /></picture></a>
+<a href="https://github.com/sah-rohan/Dirtributed-KV-Store"><picture><source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/pixel-card?username=sah-rohan&i=2&r=Dirtributed-KV-Store&mode=light&v=2026-11-28" /><img src="https://www.gitskins.com/api/section/pixel-card?username=sah-rohan&i=2&r=Dirtributed-KV-Store&mode=dark&v=2026-11-28" width="49%" alt="Dirtributed-KV-Store: fault-tolerant Raft key-value store" /></picture></a> <a href="https://github.com/sah-rohan/quantumcomputing-groversalgorithm"><picture><source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/pixel-card?username=sah-rohan&i=3&r=quantumcomputing-groversalgorithm&mode=light&v=2026-11-28" /><img src="https://www.gitskins.com/api/section/pixel-card?username=sah-rohan&i=3&r=quantumcomputing-groversalgorithm&mode=dark&v=2026-11-28" width="49%" alt="quantumcomputing-groversalgorithm: Grover's algorithm 3-SAT solver in Qiskit" /></picture></a>
+
+- [**Federated Learning Platform**](https://github.com/sah-rohan/Federated-Learning-Platform) — Utilizing distributed systems to enable privacy-preserving machine learning on decentralized data sources without ever moving raw data from edge devices
+- [**Indu Sah Foundation Software**](https://github.com/orgs/Indu-Sah-Foundation/repositories) — (~14.1k lines) Built Azure infrastructure with Terraform + high-performance Go backend + responsive React frontend
+- [**Distributed KV Store**](https://github.com/sah-rohan/Dirtributed-KV-Store) — Fault-tolerant distributed key-value store implementing the Raft consensus protocol for leader election, log replication, and automatic failover across a replicated cluster
 - [**Grover's Algorithm SAT Solver**](https://github.com/sah-rohan/quantumcomputing-groversalgorithm) — Quantum 3-SAT solver built in Qiskit using Grover's algorithm with custom phase-kickback oracles and amplitude amplification, achieving quadratic speedup over classical brute-force search
----
 
-## My Skills
+<picture>
+  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/pixel-header?username=sah-rohan&title=%3E+Skills&mode=light&v=2026-11-28" />
+  <img src="https://www.gitskins.com/api/section/pixel-header?username=sah-rohan&title=%3E+Skills&mode=dark&v=2026-11-28" width="100%" alt="Skills" />
+</picture>
 
 <div align="center">
 <img src="https://github.com/user-attachments/assets/eaed9c76-2b12-4291-9b9f-f131e8d57103" width="100">
@@ -59,18 +79,9 @@
 <img src="https://github.com/Anmol-Baranwal/Cool-GIFs-For-GitHub/assets/74038190/398b19b1-9aae-4c1f-8bc0-d172a2c08d68" width="100">
 </div>
 
----
+<picture>
+  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/studio-log?username=sah-rohan&mode=light&v=2026-11-28" />
+  <img src="https://www.gitskins.com/api/section/studio-log?username=sah-rohan&mode=dark&v=2026-11-28" width="100%" alt="The last 26 weeks of contributions, the streak and the year" />
+</picture>
 
-##  GitHub Metrics
-
-<div align="center">
-  <img src="./github-metrics.svg" width="800"/>
-</div>
-
----
-
-##  6-Month Isometric Commit Calendar
-
-<div align="center">
-  <img src="./metrics.plugin.isocalendar.svg" width="800"/>
-</div>
+<sub>Pixel Studio · made with <a href="https://www.gitskins.com/readme-generator">GitSkins</a></sub>
