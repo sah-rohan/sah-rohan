@@ -1,25 +1,25 @@
 <picture>
-  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/pixel-room?username=sah-rohan&mode=light&v=2026-11-28" />
-  <img src="https://www.gitskins.com/api/section/pixel-room?username=sah-rohan&mode=dark&v=2026-11-28" width="100%" alt="Rohan Sah's pixel studio" />
+  <source media="(prefers-color-scheme: light)" srcset="./pixel/room-light.svg" />
+  <img src="./pixel/room-dark.svg" width="100%" alt="Rohan Sah's pixel studio" />
 </picture>
 
-<sub>Hey! 👋 I'm Rohan. The window shows the weather where I am right now. The monitor scrolls my latest commits; the shelf holds a book for each language I write.</sub>
+<sub>Hey! 👋 I'm Rohan. The window follows the time of day in Iowa, the monitor scrolls my latest commits, and the shelf holds a book for each language I write. Everything here redraws itself daily from my GitHub data.</sub>
 
 <a href="https://github.com/sah-rohan">GitHub</a> · <a href="https://rohansah.dev">Website</a> · <a href="https://github.com/orgs/Indu-Sah-Foundation/repositories">Indu Sah Foundation</a>
 
 <picture>
-  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/studio-about?username=sah-rohan&mode=light&v=2026-11-28" />
-  <img src="https://www.gitskins.com/api/section/studio-about?username=sah-rohan&mode=dark&v=2026-11-28" width="100%" alt="About Rohan Sah: software engineer working on distributed systems, cloud and machine learning" />
+  <source media="(prefers-color-scheme: light)" srcset="./pixel/about-light.svg" />
+  <img src="./pixel/about-dark.svg" width="100%" alt="About Rohan Sah" />
 </picture>
 
 <picture>
-  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/pixel-hud?username=sah-rohan&mode=light&v=2026-11-28" />
-  <img src="https://www.gitskins.com/api/section/pixel-hud?username=sah-rohan&mode=dark&v=2026-11-28" width="100%" alt="Commits, pull requests, stars and best streak" />
+  <source media="(prefers-color-scheme: light)" srcset="./pixel/hud-light.svg" />
+  <img src="./pixel/hud-dark.svg" width="100%" alt="Commits, pull requests, stars, current and best streak" />
 </picture>
 
 <picture>
-  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/pixel-header?username=sah-rohan&title=%3E+Interests&mode=light&v=2026-11-28" />
-  <img src="https://www.gitskins.com/api/section/pixel-header?username=sah-rohan&title=%3E+Interests&mode=dark&v=2026-11-28" width="100%" alt="Interests" />
+  <source media="(prefers-color-scheme: light)" srcset="./pixel/header-interests-light.svg" />
+  <img src="./pixel/header-interests-dark.svg" width="100%" alt="Interests" />
 </picture>
 
 - 🌐 Distributed Systems
@@ -29,8 +29,8 @@
 - ⚛️ Quantum Computing
 
 <picture>
-  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/pixel-header?username=sah-rohan&title=%3E+Currently+working+on&mode=light&v=2026-11-28" />
-  <img src="https://www.gitskins.com/api/section/pixel-header?username=sah-rohan&title=%3E+Currently+working+on&mode=dark&v=2026-11-28" width="100%" alt="Currently working on" />
+  <source media="(prefers-color-scheme: light)" srcset="./pixel/header-currently-working-on-light.svg" />
+  <img src="./pixel/header-currently-working-on-dark.svg" width="100%" alt="Currently working on" />
 </picture>
 
 - 🚜 Building full-stack software @ **John Deere Financial**
@@ -44,12 +44,12 @@
 - 🏃 Trying to run >= 30 mins daily
 
 <picture>
-  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/pixel-header?username=sah-rohan&title=%3E+Projects&mode=light&v=2026-11-28" />
-  <img src="https://www.gitskins.com/api/section/pixel-header?username=sah-rohan&title=%3E+Projects&mode=dark&v=2026-11-28" width="100%" alt="Projects" />
+  <source media="(prefers-color-scheme: light)" srcset="./pixel/header-projects-light.svg" />
+  <img src="./pixel/header-projects-dark.svg" width="100%" alt="Projects" />
 </picture>
 
-<a href="https://github.com/sah-rohan/Federated-Learning-Platform"><picture><source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/pixel-card?username=sah-rohan&i=0&r=Federated-Learning-Platform&mode=light&v=2026-11-28" /><img src="https://www.gitskins.com/api/section/pixel-card?username=sah-rohan&i=0&r=Federated-Learning-Platform&mode=dark&v=2026-11-28" width="49%" alt="Federated-Learning-Platform: privacy-preserving machine learning on decentralized data" /></picture></a> <a href="https://github.com/Indu-Sah-Foundation/ISF-Backend"><picture><source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/pixel-card?username=sah-rohan&i=1&r=ISF-Backend&mode=light&v=2026-11-28" /><img src="https://www.gitskins.com/api/section/pixel-card?username=sah-rohan&i=1&r=ISF-Backend&mode=dark&v=2026-11-28" width="49%" alt="ISF-Backend: Indu Sah Foundation's Go backend" /></picture></a>
-<a href="https://github.com/sah-rohan/Dirtributed-KV-Store"><picture><source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/pixel-card?username=sah-rohan&i=2&r=Dirtributed-KV-Store&mode=light&v=2026-11-28" /><img src="https://www.gitskins.com/api/section/pixel-card?username=sah-rohan&i=2&r=Dirtributed-KV-Store&mode=dark&v=2026-11-28" width="49%" alt="Dirtributed-KV-Store: fault-tolerant Raft key-value store" /></picture></a> <a href="https://github.com/sah-rohan/quantumcomputing-groversalgorithm"><picture><source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/pixel-card?username=sah-rohan&i=3&r=quantumcomputing-groversalgorithm&mode=light&v=2026-11-28" /><img src="https://www.gitskins.com/api/section/pixel-card?username=sah-rohan&i=3&r=quantumcomputing-groversalgorithm&mode=dark&v=2026-11-28" width="49%" alt="quantumcomputing-groversalgorithm: Grover's algorithm 3-SAT solver in Qiskit" /></picture></a>
+<a href="https://github.com/sah-rohan/Federated-Learning-Platform"><picture><source media="(prefers-color-scheme: light)" srcset="./pixel/card-1-light.svg" /><img src="./pixel/card-1-dark.svg" width="49%" alt="Federated Learning Platform: privacy-preserving machine learning on decentralized data" /></picture></a> <a href="https://github.com/Indu-Sah-Foundation/ISF-Backend"><picture><source media="(prefers-color-scheme: light)" srcset="./pixel/card-2-light.svg" /><img src="./pixel/card-2-dark.svg" width="49%" alt="Indu Sah Foundation backend: Go on Azure with Terraform" /></picture></a>
+<a href="https://github.com/sah-rohan/Dirtributed-KV-Store"><picture><source media="(prefers-color-scheme: light)" srcset="./pixel/card-3-light.svg" /><img src="./pixel/card-3-dark.svg" width="49%" alt="Distributed KV Store: fault-tolerant key-value store on Raft" /></picture></a> <a href="https://github.com/sah-rohan/quantumcomputing-groversalgorithm"><picture><source media="(prefers-color-scheme: light)" srcset="./pixel/card-4-light.svg" /><img src="./pixel/card-4-dark.svg" width="49%" alt="Grover's algorithm 3-SAT solver in Qiskit" /></picture></a>
 
 - [**Federated Learning Platform**](https://github.com/sah-rohan/Federated-Learning-Platform) — Utilizing distributed systems to enable privacy-preserving machine learning on decentralized data sources without ever moving raw data from edge devices
 - [**Indu Sah Foundation Software**](https://github.com/orgs/Indu-Sah-Foundation/repositories) — (~14.1k lines) Built Azure infrastructure with Terraform + high-performance Go backend + responsive React frontend
@@ -57,8 +57,8 @@
 - [**Grover's Algorithm SAT Solver**](https://github.com/sah-rohan/quantumcomputing-groversalgorithm) — Quantum 3-SAT solver built in Qiskit using Grover's algorithm with custom phase-kickback oracles and amplitude amplification, achieving quadratic speedup over classical brute-force search
 
 <picture>
-  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/pixel-header?username=sah-rohan&title=%3E+Skills&mode=light&v=2026-11-28" />
-  <img src="https://www.gitskins.com/api/section/pixel-header?username=sah-rohan&title=%3E+Skills&mode=dark&v=2026-11-28" width="100%" alt="Skills" />
+  <source media="(prefers-color-scheme: light)" srcset="./pixel/header-skills-light.svg" />
+  <img src="./pixel/header-skills-dark.svg" width="100%" alt="Skills" />
 </picture>
 
 <div align="center">
@@ -80,8 +80,6 @@
 </div>
 
 <picture>
-  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/studio-log?username=sah-rohan&mode=light&v=2026-11-28" />
-  <img src="https://www.gitskins.com/api/section/studio-log?username=sah-rohan&mode=dark&v=2026-11-28" width="100%" alt="The last 26 weeks of contributions, the streak and the year" />
+  <source media="(prefers-color-scheme: light)" srcset="./pixel/log-light.svg" />
+  <img src="./pixel/log-dark.svg" width="100%" alt="The last 26 weeks of contributions, streak and yearly total" />
 </picture>
-
-<sub>Pixel Studio · made with <a href="https://www.gitskins.com/readme-generator">GitSkins</a></sub>
