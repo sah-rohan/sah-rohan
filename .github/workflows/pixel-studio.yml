@@ -1,0 +1,38 @@
+name: Pixel Studio
+
+on:
+  schedule: [{ cron: "0 */6 * * *" }] # every 6 hours, so the window's sky keeps up
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: ["scripts/pixel-studio.mjs", ".github/workflows/pixel-studio.yml"]
+
+permissions:
+  contents: write
+
+concurrency:
+  group: pixel-studio
+  cancel-in-progress: true
+
+jobs:
+  render:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+
+      - name: Render pixel studio SVGs
+        run: node scripts/pixel-studio.mjs
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+
+      - name: Commit changes
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add pixel/*.svg
+          git diff --cached --quiet || git commit -m "Update pixel studio - [Skip GitHub Action]"
+          git push
